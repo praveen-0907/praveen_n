@@ -19,7 +19,11 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<div align="right">
+  <img width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+  <br/>
+  <img width="250" src="https://github.com/user-attachments/assets/4288bc62-f982-4238-9cba-97eb525729f6" alt="Portfolio QR Code"/>
+</div>
 
 ```python
 class Praveen:
