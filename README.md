@@ -19,13 +19,11 @@
 
 ## 👨‍💻 About Me
 
-<div align="right">
-  <img width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-  <br/>
-  <img width="250" src="https://github.com/user-attachments/assets/4288bc62-f982-4238-9cba-97eb525729f6" alt="Portfolio QR Code"/>
-</div>
+<table>
+<tr>
+<td width="65%" valign="top">
 
-```python
+<pre>
 class Praveen:
     def __init__(self):
         self.name       = "Praveen Neshamani"
@@ -59,9 +57,21 @@ class Praveen:
 
 me = Praveen()
 print(me.motto())
-```
+</pre>
 
-<br clear="right"/>
+</td>
+
+<td width="35%" align="center" valign="top">
+
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" />
+
+<br/><br/>
+
+<img src="https://github.com/user-attachments/assets/4288bc62-f982-4238-9cba-97eb525729f6" width="75%" alt="Portfolio QR Code"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
